@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Премиальный Проект: Главное Меню</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 0 0 10px rgba(255,255,255,0.7);
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px rgba(255,255,255,0.7); }
+            to { text-shadow: 0 0 20px rgba(255,255,255,1), 0 0 30px rgba(0,255,255,0.8); }
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            max-width: 1200px;
+            padding: 20px;
+        }
+
+        .button-link {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 250px;
+            height: 250px;
+            background: linear-gradient(145deg, #2c3e50, #34495e);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: all 0.4s ease;
+            cursor: pointer;
+            overflow: hidden;
+        }
+
+        .button-link:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+            background: linear-gradient(145deg, #3498db, #2980b9);
+        }
+
+        .button-link::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.1), transparent);
+            transform: rotate(45deg);
+            transition: all 0.6s ease;
+        }
+
+        .button-link:hover::before {
+            animation: shine 1.5s ease-in-out infinite;
+        }
+
+        @keyframes shine {
+            0% { transform: rotate(45deg) translateX(-100%) translateY(-100%); }
+            100% { transform: rotate(45deg) translateX(100%) translateY(100%); }
+        }
+
+        .button-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .button-text {
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+    <h1>🌟 Ваш Премиальный Центр 🌟</h1>
+
+    <div class="container">
+        <!-- Кнопка 1 -->
+        <a href="page1.html" class="button-link">
+            <div class="button-icon">✨</div>
+            <div class="button-text">Страница Магии</div>
+        </a>
+
+        <!-- Кнопка 2 -->
+        <a href="page2.html" class="button-link">
+            <div class="button-icon">🚀</div>
+            <div class="button-text">Страница Технологий</div>
+        </a>
+
+        <!-- Кнопка 3 -->
+        <a href="page3.html" class="button-link">
+            <div class="button-icon">🌿</div>
+            <div class="button-text">Страница Природы</div>
+        </a>
+    </div>
+
+    <footer>© 2025 Все права защищены.</footer>
+</body>
+</html>
